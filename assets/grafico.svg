@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+<defs><linearGradient id="g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0d9488"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient></defs>
+<rect width="920" height="420" fill="#06231f"/>
+<text x="46" y="52" font-family="sans-serif" font-size="26" font-weight="700" fill="#ecfdf5">ARA 1041 · Estimated monthly generation (kWh)</text>
+<text x="46" y="80" font-family="sans-serif" font-size="15" fill="#9fd8d2">Demo site: 10 kW turbine, 22463 kWh/year net, capacity factor 29.3% — educational estimate</text>
+<line x1="46" y1="340" x2="890" y2="340" stroke="#134e4a" stroke-width="2"/>
+<rect x="70" y="167" width="44" height="173" rx="8" fill="url(#g)"/><text x="92" y="364" text-anchor="middle" font-size="13" fill="#9fd8d2">Jan</text><text x="92" y="159" text-anchor="middle" font-size="12" fill="#e6fffb">1617</text>
+<rect x="140" y="177" width="44" height="163" rx="8" fill="url(#g)"/><text x="162" y="364" text-anchor="middle" font-size="13" fill="#9fd8d2">Feb</text><text x="162" y="169" text-anchor="middle" font-size="12" fill="#e6fffb">1527</text>
+<rect x="210" y="162" width="44" height="178" rx="8" fill="url(#g)"/><text x="232" y="364" text-anchor="middle" font-size="13" fill="#9fd8d2">Mar</text><text x="232" y="154" text-anchor="middle" font-size="12" fill="#e6fffb">1662</text>
+<rect x="280" y="148" width="44" height="192" rx="8" fill="url(#g)"/><text x="302" y="364" text-anchor="middle" font-size="13" fill="#9fd8d2">Apr</text><text x="302" y="140" text-anchor="middle" font-size="12" fill="#e6fffb">1797</text>
+<rect x="350" y="129" width="44" height="211" rx="8" fill="url(#g)"/><text x="372" y="364" text-anchor="middle" font-size="13" fill="#9fd8d2">May</text><text x="372" y="121" text-anchor="middle" font-size="12" fill="#e6fffb">1977</text>
+<rect x="420" y="110" width="44" height="230" rx="8" fill="url(#g)"/><text x="442" y="364" text-anchor="middle" font-size="13" fill="#9fd8d2">Jun</text><text x="442" y="102" text-anchor="middle" font-size="12" fill="#e6fffb">2156</text>
+<rect x="490" y="100" width="44" height="240" rx="8" fill="url(#g)"/><text x="512" y="364" text-anchor="middle" font-size="13" fill="#9fd8d2">Jul</text><text x="512" y="92" text-anchor="middle" font-size="12" fill="#e6fffb">2246</text>
+<rect x="560" y="105" width="44" height="235" rx="8" fill="url(#g)"/><text x="582" y="364" text-anchor="middle" font-size="13" fill="#9fd8d2">Aug</text><text x="582" y="97" text-anchor="middle" font-size="12" fill="#e6fffb">2201</text>
+<rect x="630" y="124" width="44" height="216" rx="8" fill="url(#g)"/><text x="652" y="364" text-anchor="middle" font-size="13" fill="#9fd8d2">Sep</text><text x="652" y="116" text-anchor="middle" font-size="12" fill="#e6fffb">2022</text>
+<rect x="700" y="143" width="44" height="197" rx="8" fill="url(#g)"/><text x="722" y="364" text-anchor="middle" font-size="13" fill="#9fd8d2">Oct</text><text x="722" y="135" text-anchor="middle" font-size="12" fill="#e6fffb">1842</text>
+<rect x="770" y="158" width="44" height="182" rx="8" fill="url(#g)"/><text x="792" y="364" text-anchor="middle" font-size="13" fill="#9fd8d2">Nov</text><text x="792" y="150" text-anchor="middle" font-size="12" fill="#e6fffb">1707</text>
+<rect x="840" y="158" width="44" height="182" rx="8" fill="url(#g)"/><text x="862" y="364" text-anchor="middle" font-size="13" fill="#9fd8d2">Dec</text><text x="862" y="150" text-anchor="middle" font-size="12" fill="#e6fffb">1707</text>
+</svg>
